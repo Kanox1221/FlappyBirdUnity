@@ -1,0 +1,52 @@
+# Unity generated files
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/MemoryCaptures/
+/UserSecrets/
+
+# Package caches (huge 파일들)
+Library/PackageCache/
+# (PackageCache는 Library/로 이미 잡히지만 명시적으로 적어둠)
+
+# Crash / profiler / system files
+sysinfo.txt
+*.stacktrace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.vscode/
+.vs/
+.idea/
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# Visual Studio / Rider generated project files (선택: 필요 없으면 커밋하지 않음)
+*.csproj
+*.unityproj
+*.sln
+
+# Unity packages that are generated (예: 캐시)
+*.unitypackage
+
+# Build outputs
+*.apk
+*.aab
+*.exe
+*.app
+*.xcodeproj
+*.xcworkspace
+*.ipa
+
+# Other
+*.log
+*.tmp
