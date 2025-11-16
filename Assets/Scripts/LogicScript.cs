@@ -21,10 +21,10 @@ public class LogicScript : MonoBehaviour
     {
         if (isGamePlaying)
         {
-            playerScore = playerScore + scoreToAdd;
+            playerScore += scoreToAdd;
             scoreText.text = playerScore.ToString();
             scoreSound.Play();
-            currentScore++;
+            currentScore += scoreToAdd;
         }
     }
 
